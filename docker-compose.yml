@@ -1,0 +1,8 @@
+services:
+  researcher:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./output:/app/output
+    command: ["research", "--topic", "AI agents in 2025"]
